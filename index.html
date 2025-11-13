@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Резюме Віталій Попіль</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Перемикач теми -->
+<button id="themeToggle">Змінити тему</button>
+
+<h1>Віталій Попіль</h1>
+<div class="contact">
+    м. Львів, Україна | +38 (095) 123-02-61 | vitalii.popil@gmail.com
+</div>
+
+<div class="section">
+    <h2>Мета</h2>
+    <p>Забезпечити ефективну роботу бізнес-процесів шляхом управління персоналом, координації операцій та надання високоякісного обслуговування клієнтів.</p>
+</div>
+
+<div class="section">
+    <h2>Досвід роботи</h2>
+    <p><strong>Заступник керівника</strong><br>Банк "Прайм" | Львів, Україна | Липень 2022 – теперішній час</p>
+    <p>Координація персоналу, підвищення ефективності внутрішніх процесів, робота з клієнтами.</p>
+
+    <p><strong>Провідний спеціаліст</strong><br>ФінГарант | Львів, Україна | Січень 2019 – Травень 2021</p>
+    <p>Організація бізнес-процесів, аналіз фінансових звітів, підтримка клієнтів.</p>
+
+    <p><strong>Фахівець з обслуговування клієнтів</strong><br>ФінГарант | Львів, Україна | Липень 2017 – Грудень 2018</p>
+    <p>Консультації клієнтів, обробка транзакцій, впровадження внутрішніх стандартів обслуговування.</p>
+</div>
+
+<div class="section">
+    <h2>Освіта</h2>
+    <p><strong>Бізнес-адміністрування</strong><br>Львівський економічний університет | Львів, Україна | 2014 – 2019</p>
+    <p>Середній бал: 4.5. Курсова робота на тему оптимізації банківських процесів.</p>
+</div>
+
+<div class="section">
+    <h2>Комунікація</h2>
+    <p>Ефективна взаємодія з командою, успішні презентації нових проєктів та звітності перед керівництвом.</p>
+</div>
+
+<div class="section">
+    <h2>Лідерство</h2>
+    <p>Очолював команду з 10 співробітників, регулярно перевищували планові показники.</p>
+</div>
+
+<div class="section">
+    <h2>Рекомендації</h2>
+    <p>Доступні на запит.</p>
+</div>
+
+<div class="section">
+    <h2>Коментарі роботодавців</h2>
+    <div id="comments"></div>
+</div>
+
+<footer>
+    <h3>Інформація про браузер та ОС:</h3>
+    <div id="browserInfo"></div>
+</footer>
+
+<!-- Модальне вікно -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <form action="https://formspree.io/f/movdgvze" method="POST">
+            <h3>Форма зворотнього зв'язку</h3>
+            <label>Ім’я: <br><input type="text" name="name" required></label>
+            <label>Email: <br><input type="email" name="email" required></label>
+            <label>Телефон: <br><input type="tel" name="phone"></label>
+            <label>Повідомлення:<br><textarea name="message" rows="4"></textarea></label>
+            <button type="submit">Відправити</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,45 @@
+body {
+    font-family: "Georgia", serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 40px;
+    background-color: #fff;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.night {
+    background-color: #121212;
+    color: #f0f0f0;
+}
+
+h1, h2 {
+    color: #4C8B39;
+}
+
+body.night h1, body.night h2 {
+    color: #A0E57A;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 60px;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: white;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+body.night .modal-content {
+    background-color: #333;
+    color: #fff;
+}
+
